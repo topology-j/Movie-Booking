@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.log
+
+# Node
+node_modules/
+dist/
+dev.log
+
+# Logs
+*.log
+server.log
+server_err.log
+uvicorn_stderr.log
+uvicorn_stdout.log
+frontend_stderr.log
+frontend_stdout.log
+cinema_stderr.log
+cinema_stdout.log
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/

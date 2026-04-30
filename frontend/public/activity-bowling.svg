@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="lane" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#613b1b"/>
+      <stop offset="1" stop-color="#d49a4d"/>
+    </linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111827"/>
+      <stop offset="1" stop-color="#26344f"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <path d="M165 450 300 80h200l135 370z" fill="url(#lane)"/>
+  <path d="M300 80h200M224 290h352M190 385h420" stroke="#f7d08a" stroke-width="8" opacity=".55"/>
+  <circle cx="245" cy="315" r="72" fill="#191a2f" stroke="#74c0fc" stroke-width="9"/>
+  <circle cx="220" cy="290" r="14" fill="#0b1020"/>
+  <circle cx="260" cy="285" r="14" fill="#0b1020"/>
+  <circle cx="250" cy="330" r="14" fill="#0b1020"/>
+  <g fill="#fff7ed" stroke="#f59e0b" stroke-width="6">
+    <path d="M388 225c20-60 48-60 68 0l-10 100h-48z"/>
+    <path d="M470 210c18-54 44-54 62 0l-9 90h-44z"/>
+    <path d="M318 210c18-54 44-54 62 0l-9 90h-44z"/>
+  </g>
+</svg>
